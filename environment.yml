@@ -1,0 +1,12 @@
+# Conda environment file
+name: astro
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - jupyterlab
+  - numpy
+  - scipy
+  - matplotlib
+  - astropy
+  - reproject
