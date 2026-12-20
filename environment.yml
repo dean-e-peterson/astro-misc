@@ -11,3 +11,4 @@ dependencies:
   - astropy
   - astroquery
   - reproject
+  - boto3
